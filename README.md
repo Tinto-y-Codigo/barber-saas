@@ -2,7 +2,7 @@
 
 Plataforma de automatización para barberías de Medellín: la agenda se llena sola, el asistente de WhatsApp agenda y cobra el anticipo, y los que llegan sin cita esperan desde la casa con la fila virtual.
 
-**Demo en línea:** https://bayronlondonoc.github.io/barber-saas/ (con datos de ejemplo, sin servidor)
+**Demo en línea:** https://tinto-y-codigo.github.io/barber-saas/ (con datos de ejemplo, sin servidor)
 
 ## Qué hace
 
